@@ -3,7 +3,7 @@
 const FILES = {
   "./": [
     "text/html; charset=utf-8",
-    "437e7653a3eed458e8652f7df8b2cbc0c76969c143063ed227b50e8209c0b0fd"
+    "2ed4cd54e27bc3bf6f16e383802aef17eeeb923c270826a8ec06bb9a157bcbf3"
   ],
   "./manifest.webmanifest": [
     "application/manifest+json",
@@ -22,7 +22,7 @@ const FILES = {
     "382016be089f60cb049e6209ae302d2aac07061a261513cde6843b043676d7ad"
   ]
 }; // path: [type, SHA-256]
-const CACHE = 'tally-98c825c18fbcc324';
+const CACHE = 'tally-42f4fc5fadffc851';
 
 const hex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
 /** Fetched past every cache and compared with its fingerprint: a half-copied website never becomes the app. */
